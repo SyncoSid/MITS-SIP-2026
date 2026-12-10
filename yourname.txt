@@ -1,1 +1,6 @@
-SIDDHANT GUPTA CSBS 
+Name: SIDDHANT GUPTA
+Enrollment Number: BTCB25O1124
+
+Today I learned how to initialize Git,
+create repositories, commit changes,
+and push projects to GitHub.
